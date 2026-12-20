@@ -9,7 +9,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 try:
-    from agent.agent import Agent
+    from agent import Agent
 except ModuleNotFoundError as exc:
     if exc.name != "agent":
         raise
