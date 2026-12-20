@@ -68,13 +68,9 @@ Rules:
 
 
 def call_llm(prompt: str) -> dict:
-
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
-        messages=[
-            {"role": "system", "content": SYSTEM_PROMPT},
-            {"role": "user", "content": prompt}
-        ],
+        model="llama-3.3-70b-versatile",
+        messages=messages,
         temperature=0
     )
 
